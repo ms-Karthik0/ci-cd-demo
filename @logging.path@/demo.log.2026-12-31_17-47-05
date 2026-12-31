@@ -1,0 +1,2 @@
+[INFO ] 2026-12-31 17:47:05.655 [] [] [SpringApplicationShutdownHook] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-31 17:47:05.688 [] [] [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete

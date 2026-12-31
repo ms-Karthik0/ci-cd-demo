@@ -1,0 +1,6 @@
+[INFO ] 2026-12-31 17:54:40.096 [] [] [main] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@4fecf308
+[INFO ] 2026-12-31 17:54:40.850 [] [] [main] [demo] org.springframework.boot.test.mock.web.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+[INFO ] 2026-12-31 17:54:40.851 [] [] [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Initializing Servlet ''
+[INFO ] 2026-12-31 17:54:40.862 [] [] [main] [demo] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[INFO ] 2026-12-31 17:54:40.870 [] [] [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Completed initialization in 18 ms
+[INFO ] 2026-12-31 17:54:40.940 [] [] [main] [demo] com.hulkhire.demo.DemoApplicationTests - Started DemoApplicationTests in 2.331 seconds (process running for 3.667)

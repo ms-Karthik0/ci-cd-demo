@@ -1,0 +1,4 @@
+[INFO ] 2026-12-31 17:46:46.759 [] [] [restartedMain] [demo] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[INFO ] 2026-12-31 17:46:46.874 [] [] [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-31 17:46:46.958 [] [] [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-31 17:46:46.975 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 6.252 seconds (process running for 7.805)
