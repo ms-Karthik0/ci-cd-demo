@@ -30,7 +30,7 @@ jobs:
     
     # Build Docker image
     - name: Build Docker image
-      run: docker build -t ${{ env.IMAGE_NAME }} .
+      run: docker build -t ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:latest .
 
     # Log in to Docker Hub
     - name: Log in to Docker Hub
