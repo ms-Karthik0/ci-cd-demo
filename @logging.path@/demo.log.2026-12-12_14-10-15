@@ -1,0 +1,5 @@
+[INFO ] 2026-12-12 14:10:15.339 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 14832 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-12 14:10:15.346 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-12 14:10:15.347 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - The following 1 profile is active: "local"
+[INFO ] 2026-12-12 14:10:15.402 [] [] [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[INFO ] 2026-12-12 14:10:15.403 [] [] [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'

@@ -1,0 +1,2 @@
+[INFO ] 2026-12-07 20:19:21.037 [] [] [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[INFO ] 2026-12-07 20:19:21.042 [] [] [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'

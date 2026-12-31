@@ -1,0 +1,3 @@
+[INFO ] 2026-12-10 18:16:56.486 [] [] [main] [demo] com.hulkhire.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 24.0.1 with PID 14148 (started by mskar in E:\demo)
+[DEBUG] 2026-12-10 18:16:56.495 [] [] [main] [demo] com.hulkhire.demo.DemoApplicationTests - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-10 18:16:56.498 [] [] [main] [demo] com.hulkhire.demo.DemoApplicationTests - The following 1 profile is active: "local"

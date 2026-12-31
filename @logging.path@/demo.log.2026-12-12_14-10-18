@@ -1,0 +1,7 @@
+[INFO ] 2026-12-12 14:10:18.045 [] [] [restartedMain] [demo] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[INFO ] 2026-12-12 14:10:18.108 [] [] [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-12 14:10:18.123 [] [] [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-12 14:10:18.136 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 3.344 seconds (process running for 4.045)
+[INFO ] 2026-12-12 14:10:18.924 [] [] [RMI TCP Connection(2)-127.0.0.1] [demo] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-12 14:10:18.924 [] [] [RMI TCP Connection(2)-127.0.0.1] [demo] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-12 14:10:18.925 [] [] [RMI TCP Connection(2)-127.0.0.1] [demo] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms

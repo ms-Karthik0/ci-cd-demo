@@ -1,0 +1,194 @@
+[INFO ] 2026-12-07 19:33:35.650 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 24.0.1 with PID 33056 (started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:33:35.653 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:33:35.656 [main] [demo] com.hulkhire.demo.DemoApplicationTests - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:33:37.204 [main] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@2173a742
+[INFO ] 2026-12-07 19:33:38.050 [main] [demo] org.springframework.boot.test.mock.web.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+[INFO ] 2026-12-07 19:33:38.052 [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Initializing Servlet ''
+[INFO ] 2026-12-07 19:33:38.056 [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Completed initialization in 2 ms
+[INFO ] 2026-12-07 19:33:38.109 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Started DemoApplicationTests in 3.501 seconds (process running for 6.104)
+[WARN ] 2026-12-07 19:33:39.425 [main] [demo] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+[INFO ] 2026-12-07 19:33:39.999 [main] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>DemoServiceImpl constructor called
+[INFO ] 2026-12-07 19:34:25.380 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Starting DemoApplicationTests using Java 24.0.1 with PID 40732 (started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:34:25.385 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:34:25.389 [main] [demo] com.hulkhire.demo.DemoApplicationTests - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:34:26.742 [main] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@1a538ed8
+[INFO ] 2026-12-07 19:34:27.612 [main] [demo] org.springframework.boot.test.mock.web.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+[INFO ] 2026-12-07 19:34:27.614 [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Initializing Servlet ''
+[INFO ] 2026-12-07 19:34:27.620 [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Completed initialization in 3 ms
+[INFO ] 2026-12-07 19:34:27.668 [main] [demo] com.hulkhire.demo.DemoApplicationTests - Started DemoApplicationTests in 3.307 seconds (process running for 5.798)
+[INFO ] 2026-12-07 19:34:29.068 [main] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[INFO ] 2026-12-07 19:34:29.599 [main] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>DemoServiceImpl constructor called
+[INFO ] 2026-12-07 19:35:45.104 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:35:45.110 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:35:45.111 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:35:45.246 [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[INFO ] 2026-12-07 19:35:45.247 [restartedMain] [demo] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[INFO ] 2026-12-07 19:35:47.230 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:35:47.288 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:35:47.291 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:35:47.292 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:35:47.379 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2130 ms
+[INFO ] 2026-12-07 19:35:47.516 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@2dc20d14
+[INFO ] 2026-12-07 19:35:48.123 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:35:48.171 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:35:48.182 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 4.196 seconds (process running for 5.681)
+[INFO ] 2026-12-07 19:36:33.460 [http-nio-8085-exec-3] [demo] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-07 19:36:33.461 [http-nio-8085-exec-3] [demo] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-07 19:36:33.464 [http-nio-8085-exec-3] [demo] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+[INFO ] 2026-12-07 19:36:33.543 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[DEBUG] 2026-12-07 19:36:33.544 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Debug for logging
+[INFO ] 2026-12-07 19:36:33.544 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Info for logging
+[WARN ] 2026-12-07 19:36:33.544 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Warn for logging
+[ERROR] 2026-12-07 19:36:33.545 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Error for logging
+[INFO ] 2026-12-07 19:38:05.124 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:38:05.134 [Thread-1] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:38:05.136 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:05.154 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:38:05.155 [Thread-1] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:05.331 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:38:05.331 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:38:05.332 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:38:05.717 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:38:05.718 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:05.719 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:38:05.720 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:38:05.767 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 428 ms
+[INFO ] 2026-12-07 19:38:05.791 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@6c0ba8f8
+[INFO ] 2026-12-07 19:38:05.909 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:05.917 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:38:05.922 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.679 seconds (process running for 143.421)
+[INFO ] 2026-12-07 19:38:05.925 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:38:07.309 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:38:07.313 [Thread-5] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:38:07.313 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:07.332 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:38:07.333 [Thread-5] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:07.455 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:38:07.456 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:38:07.456 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:38:07.721 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:38:07.722 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:07.723 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:38:07.723 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:38:07.762 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 302 ms
+[INFO ] 2026-12-07 19:38:07.779 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@22075e7b
+[INFO ] 2026-12-07 19:38:07.873 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:07.879 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:38:07.883 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.48 seconds (process running for 145.383)
+[INFO ] 2026-12-07 19:38:07.886 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:38:10.279 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:38:10.282 [Thread-9] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:38:10.284 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:10.306 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:38:10.307 [Thread-9] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:10.422 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:38:10.423 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:38:10.423 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:38:10.662 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:38:10.663 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:10.664 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:38:10.664 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:38:10.707 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 280 ms
+[INFO ] 2026-12-07 19:38:10.722 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@978d4e7
+[INFO ] 2026-12-07 19:38:10.806 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:10.814 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:38:10.818 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.441 seconds (process running for 148.317)
+[INFO ] 2026-12-07 19:38:10.819 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:38:14.215 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:38:14.218 [Thread-13] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:38:14.219 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:14.233 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:38:14.235 [Thread-13] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:14.334 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:38:14.334 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:38:14.335 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:38:14.552 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:38:14.554 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:14.555 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:38:14.555 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:38:14.593 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 256 ms
+[INFO ] 2026-12-07 19:38:14.607 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@23a251e8
+[INFO ] 2026-12-07 19:38:14.680 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:14.686 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:38:14.689 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.395 seconds (process running for 152.188)
+[INFO ] 2026-12-07 19:38:14.691 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:38:19.103 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:38:19.106 [Thread-17] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:38:19.107 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:19.121 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:38:19.122 [Thread-17] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:19.251 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:38:19.252 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:38:19.252 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:38:19.493 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:38:19.495 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:19.496 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:38:19.496 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:38:19.531 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 273 ms
+[INFO ] 2026-12-07 19:38:19.546 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@1304a320
+[INFO ] 2026-12-07 19:38:19.615 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:38:19.622 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:38:19.625 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.43 seconds (process running for 157.125)
+[INFO ] 2026-12-07 19:38:19.627 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:38:26.441 [http-nio-8085-exec-2] [demo] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-07 19:38:26.441 [http-nio-8085-exec-2] [demo] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-07 19:38:26.442 [http-nio-8085-exec-2] [demo] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+[INFO ] 2026-12-07 19:38:26.444 [http-nio-8085-exec-2] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[DEBUG] 2026-12-07 19:38:26.445 [http-nio-8085-exec-2] [demo] com.hulkhire.demo.controller.DemoController - ===>Debug for logging
+[INFO ] 2026-12-07 19:38:26.445 [http-nio-8085-exec-2] [demo] com.hulkhire.demo.controller.DemoController - ===>Info for logging
+[WARN ] 2026-12-07 19:38:26.445 [http-nio-8085-exec-2] [demo] com.hulkhire.demo.controller.DemoController - ===>Warn for logging
+[ERROR] 2026-12-07 19:38:26.445 [http-nio-8085-exec-2] [demo] com.hulkhire.demo.controller.DemoController - ===>Error for logging
+[INFO ] 2026-12-07 19:40:42.128 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+[INFO ] 2026-12-07 19:40:42.148 [Thread-21] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:40:42.154 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:40:42.178 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:40:42.180 [Thread-21] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:18.954 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:42:18.955 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:42:18.955 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:42:19.168 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:42:19.169 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:19.170 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:42:19.171 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:42:19.207 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 249 ms
+[INFO ] 2026-12-07 19:42:19.219 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@62caa15c
+[INFO ] 2026-12-07 19:42:19.295 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:19.303 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:42:19.307 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.398 seconds (process running for 396.806)
+[INFO ] 2026-12-07 19:42:19.308 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:42:57.850 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:42:57.854 [Thread-29] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:42:57.855 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:57.868 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:42:57.868 [Thread-29] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:58.019 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:42:58.019 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:42:58.021 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:42:58.251 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:42:58.252 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:58.252 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:42:58.254 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:42:58.294 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 270 ms
+[INFO ] 2026-12-07 19:42:58.313 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@3bf77f97
+[INFO ] 2026-12-07 19:42:58.405 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:42:58.413 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:42:58.417 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.437 seconds (process running for 435.917)
+[INFO ] 2026-12-07 19:42:58.420 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+[INFO ] 2026-12-07 19:43:01.819 [File Watcher] [demo] org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+[INFO ] 2026-12-07 19:43:01.822 [Thread-33] [demo] org.springframework.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+[INFO ] 2026-12-07 19:43:01.822 [tomcat-shutdown] [demo] org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:43:01.845 [tomcat-shutdown] [demo] org.springframework.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+[INFO ] 2026-12-07 19:43:01.846 [Thread-33] [demo] org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:43:02.008 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 31032 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 19:43:02.009 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 19:43:02.010 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"
+[INFO ] 2026-12-07 19:43:02.243 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-07 19:43:02.244 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:43:02.245 [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-07 19:43:02.245 [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-07 19:43:02.282 [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 268 ms
+[INFO ] 2026-12-07 19:43:02.297 [restartedMain] [demo] com.hulkhire.demo.config.AppConfig - ===>Created Random bean1: java.util.Random@41675ab9
+[INFO ] 2026-12-07 19:43:02.389 [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-07 19:43:02.396 [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat started on port 8085 (http) with context path '/'
+[INFO ] 2026-12-07 19:43:02.401 [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Started DemoApplication in 0.44 seconds (process running for 439.9)
+[INFO ] 2026-12-07 19:43:02.402 [restartedMain] [demo] org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged

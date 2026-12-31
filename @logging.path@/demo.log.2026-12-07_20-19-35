@@ -1,0 +1,13 @@
+[INFO ] 2026-12-07 20:19:35.446 [] [] [http-nio-8085-exec-1] [demo] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-07 20:19:35.449 [] [] [http-nio-8085-exec-1] [demo] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-07 20:19:35.455 [] [] [http-nio-8085-exec-1] [demo] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+[INFO ] 2026-12-07 20:19:35.551 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[DEBUG] 2026-12-07 20:19:35.554 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Debug for logging
+[INFO ] 2026-12-07 20:19:35.570 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Info for logging
+[WARN ] 2026-12-07 20:19:35.570 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Warn for logging
+[ERROR] 2026-12-07 20:19:35.571 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Error for logging
+[INFO ] 2026-12-07 20:19:35.609 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>DemoServiceImpl constructor called
+[INFO ] 2026-12-07 20:19:35.618 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>PostConstruct called for DemoServiceImpl
+[INFO ] 2026-12-07 20:19:35.621 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - Processing demo request in service implementation:
+[INFO ] 2026-12-07 20:19:35.622 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - Generated random value: 41
+[INFO ] 2026-12-07 20:19:35.623 [6b16c77f771cdf4243c4825ab9dd1c61] [43c4825ab9dd1c61] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Sending demo response: a988278f-a42b-4961-8cd8-7088d7178855 RandomValue: 41

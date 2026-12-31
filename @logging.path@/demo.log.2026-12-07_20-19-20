@@ -1,0 +1,3 @@
+[INFO ] 2026-12-07 20:19:20.875 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Starting DemoApplication using Java 24.0.1 with PID 22296 (E:\demo\target\classes started by mskar in E:\demo)
+[DEBUG] 2026-12-07 20:19:20.889 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - Running with Spring Boot v4.2.0, Spring v7.1.0
+[INFO ] 2026-12-07 20:19:20.891 [] [] [restartedMain] [demo] com.hulkhire.demo.DemoApplication - No active profile set, falling back to 1 default profile: "default"

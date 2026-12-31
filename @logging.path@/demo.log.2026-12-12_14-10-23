@@ -1,0 +1,11 @@
+[INFO ] 2026-12-12 14:10:23.941 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[DEBUG] 2026-12-12 14:10:23.943 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Debug for logging
+[INFO ] 2026-12-12 14:10:23.943 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Info for logging
+[WARN ] 2026-12-12 14:10:23.944 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Warn for logging
+[ERROR] 2026-12-12 14:10:23.944 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Error for logging
+[INFO ] 2026-12-12 14:10:23.961 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>DemoServiceImpl constructor called
+[INFO ] 2026-12-12 14:10:23.963 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - ===========>PostConstruct called for DemoServiceImpl
+[INFO ] 2026-12-12 14:10:23.965 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - Processing demo request in service implementation:
+[INFO ] 2026-12-12 14:10:23.966 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - json to java object mapper: null
+[INFO ] 2026-12-12 14:10:23.966 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.service.impl.DemoServiceImpl - Generated random value: 84
+[INFO ] 2026-12-12 14:10:23.966 [6b1d087730aaa445150fed0b69263636] [150fed0b69263636] [http-nio-8085-exec-1] [demo] com.hulkhire.demo.controller.DemoController - ===>Sending demo response: ecc17482-394b-48a4-969b-bd488ca2791f RandomValue: 84

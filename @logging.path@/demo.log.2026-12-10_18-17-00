@@ -1,0 +1,5 @@
+[INFO ] 2026-12-10 18:17:00.305 [] [] [main] [demo] org.springframework.boot.test.mock.web.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+[INFO ] 2026-12-10 18:17:00.309 [] [] [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Initializing Servlet ''
+[INFO ] 2026-12-10 18:17:00.327 [] [] [main] [demo] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+[INFO ] 2026-12-10 18:17:00.344 [] [] [main] [demo] org.springframework.test.web.servlet.TestDispatcherServlet - Completed initialization in 33 ms
+[INFO ] 2026-12-10 18:17:00.470 [] [] [main] [demo] com.hulkhire.demo.DemoApplicationTests - Started DemoApplicationTests in 4.918 seconds (process running for 7.376)

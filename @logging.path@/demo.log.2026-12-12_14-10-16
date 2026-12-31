@@ -1,0 +1,5 @@
+[INFO ] 2026-12-12 14:10:16.847 [] [] [restartedMain] [demo] org.springframework.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8085 (http)
+[INFO ] 2026-12-12 14:10:16.865 [] [] [restartedMain] [demo] org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8085"]
+[INFO ] 2026-12-12 14:10:16.867 [] [] [restartedMain] [demo] org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[INFO ] 2026-12-12 14:10:16.868 [] [] [restartedMain] [demo] org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27]
+[INFO ] 2026-12-12 14:10:16.920 [] [] [restartedMain] [demo] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1516 ms

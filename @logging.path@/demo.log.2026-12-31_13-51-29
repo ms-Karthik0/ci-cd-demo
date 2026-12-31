@@ -1,0 +1,1 @@
+[INFO ] 2026-12-31 13:51:29.774 [] [] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] [demo] com.hulkhire.demo.controller.KafkaConsumerController - Kafka message received: msg14

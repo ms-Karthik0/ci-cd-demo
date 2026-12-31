@@ -1,0 +1,5 @@
+[INFO ] 2026-12-07 19:50:53.109 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Received demo request
+[DEBUG] 2026-12-07 19:50:53.114 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Debug for logging
+[INFO ] 2026-12-07 19:50:53.114 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Info for logging
+[WARN ] 2026-12-07 19:50:53.114 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Warn for logging
+[ERROR] 2026-12-07 19:50:53.114 [http-nio-8085-exec-3] [demo] com.hulkhire.demo.controller.DemoController - ===>Error for logging
