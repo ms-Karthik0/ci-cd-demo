@@ -5,7 +5,7 @@ on:
     branches: [ main ]
 
 env:
-  IMAGE_NAME: ci-cd-demo
+  IMAGE_NAME: ci-cd-demos
 
 jobs:
   build-deploy:
