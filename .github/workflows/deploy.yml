@@ -43,7 +43,7 @@ jobs:
     - name: Push Docker image to Docker Hub
       run: docker push ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:latest
 
-deploy:
+  deploy:
 
     name: Deploy to EC2
     runs-on: ubuntu-latest
